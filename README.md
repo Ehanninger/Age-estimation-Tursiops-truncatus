@@ -16,4 +16,5 @@ Analyses were conducted in R (version 4.4.2).
 
 ## Associated publication
 
-Hanninger et al. The applicability of a radiographic bone ageing method designed for bottlenose dolphins (*Tursiops truncatus*) in human care to a free-ranging population in Aotearoa New Zealand. *New Zealand Veterinary Journal* (manuscript under review).
+Hanninger, E.-M. F., Barratclough, A., Betty, E. L., Dittmer, K. E., & Stockin, K. A. (in press). The applicability of a radiographic bone ageing method designed for bottlenose dolphins (*Tursiops truncatus*) in human care to a free-ranging population in Aotearoa New Zealand. *New Zealand Veterinary Journal*.
+
